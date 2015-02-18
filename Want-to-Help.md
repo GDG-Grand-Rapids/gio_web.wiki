@@ -14,3 +14,10 @@ When taking on an issue, please do the following:
 - Provide an estimate of how long you think it will take to complete
 - Ask as many questions as necessary until you feel comfortable tackling
 
+## Coding ##
+When coding, we follow the [Nvie Successful Branching Model](http://nvie.com/posts/a-successful-git-branching-model/)
+- when working on a feature, create a branch from develop
+- after you have completed the feature, submit a Pull Request into develop
+- Once it has been reviewed, and accepted, it will be merged into the develop branch
+- **master** branch is used purely for releases
+
